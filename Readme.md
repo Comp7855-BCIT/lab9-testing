@@ -11,6 +11,8 @@ You will practice:
 
 The goal is to make your app testable without real Firebase credentials or network access.
 
+> **Starter note:** this repository includes one baseline `tests/test_smoke.py` so the provided GitHub Actions workflow (`.github/workflows/ci.yml`) starts green. Replace/extend it with your real Lab 9 tests.
+
 ---
 
 ## Quick Setup (One-Time)
